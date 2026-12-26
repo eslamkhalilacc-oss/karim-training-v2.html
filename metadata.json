@@ -1,0 +1,6 @@
+{
+  "name": "ملف التدريب",
+  "description": "برنامج تدريب وتغذية متكامل لمدة 3 شهور لكريم الصاوي مع صور التمارين المتحركة ومخطط الحركة ومؤقت الراحة ومتابعة الوجبات والمياه.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
